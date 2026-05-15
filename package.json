@@ -1,0 +1,28 @@
+{
+  "name": "memory-platform",
+  "version": "0.1.0",
+  "description": "Unified memory and code intelligence platform — claude-mem MCP proxy with codebase-memory-mcp integration",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/mem-platform"
+  ],
+  "scripts": {
+    "build": "npm run build -w packages/mem-platform",
+    "dev": "npm run dev -w packages/mem-platform",
+    "build-and-sync": "npm run build-and-sync -w packages/mem-platform",
+    "worker:start": "npm run worker:start -w packages/mem-platform",
+    "worker:stop": "npm run worker:stop -w packages/mem-platform",
+    "worker:restart": "npm run worker:restart -w packages/mem-platform",
+    "worker:status": "npm run worker:status -w packages/mem-platform",
+    "test": "npm run test -w packages/mem-platform",
+    "typecheck": "npm run typecheck -w packages/mem-platform",
+    "fetch-cbm": "node scripts/fetch-cbm.js",
+    "install-plugin": "node scripts/install-plugin.js"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "bun": ">=1.0.0"
+  },
+  "license": "Apache-2.0"
+}

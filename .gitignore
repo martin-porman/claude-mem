@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+*.db
+*.db-shm
+*.db-wal
+*.log
+.env
+.chroma/
+.claude-mem/
+.DS_Store
+*.tgz
+coverage/
+.cache/
+packages/cbm-bin/codebase-memory-mcp
+packages/cbm-bin/codebase-memory-mcp-*
