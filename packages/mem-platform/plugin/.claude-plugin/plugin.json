@@ -1,0 +1,8 @@
+{
+  "name": "mem-platform",
+  "version": "0.1.0",
+  "description": "Unified memory + code intelligence — session memory with codebase graph in one plugin. Replaces claude-mem and adds codebase-memory-mcp tools.",
+  "permissions": [
+    "mcp"
+  ]
+}

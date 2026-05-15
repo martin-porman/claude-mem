@@ -1,0 +1,39 @@
+{
+  "name": "mem-platform",
+  "version": "0.1.0",
+  "description": "Unified memory and code intelligence MCP server — session memory + code graph in one plugin",
+  "type": "module",
+  "bin": {
+    "mem-platform": "./dist/bin/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "plugin"
+  ],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "build-and-sync": "npm run build && echo 'Build complete'",
+    "dev": "npm run build -- --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "worker:start": "bun plugin/scripts/worker-service.cjs start",
+    "worker:stop": "bun plugin/scripts/worker-service.cjs stop",
+    "worker:restart": "bun plugin/scripts/worker-service.cjs restart",
+    "worker:status": "bun plugin/scripts/worker-service.cjs status"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.13",
+    "@types/node": "^25.6.2",
+    "typescript": "^6.0.3"
+  },
+  "license": "Apache-2.0"
+}

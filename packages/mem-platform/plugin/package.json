@@ -1,0 +1,19 @@
+{
+  "name": "mem-platform",
+  "version": "0.1.0",
+  "description": "Unified memory + code intelligence — session memory with codebase graph in one plugin",
+  "author": "Martin",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "mem-platform": "./dist/bin/index.js"
+  },
+  "files": [
+    "dist",
+    "plugin"
+  ],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "postinstall": "node scripts/postinstall.js"
+  }
+}
